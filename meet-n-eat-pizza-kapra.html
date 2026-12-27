@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet-n-Eat Pizza Kapra</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50 font-sans text-slate-800 antialiased">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2">
+                <i class="fa-solid fa-pizza-slice text-red-600 text-3xl"></i>
+                <span class="text-2xl font-black tracking-wider text-slate-900 uppercase">Meet-n-Eat <span class="text-red-600">Pizza</span></span>
+            </a>
+            <nav class="hidden md:flex items-center gap-8 font-medium text-slate-600">
+                <a href="#menu" class="hover:text-red-600 transition">Menu</a>
+                <a href="#about" class="hover:text-red-600 transition">About Us</a>
+                <a href="#reviews" class="hover:text-red-600 transition">Reviews</a>
+                <a href="#contact" class="hover:text-red-600 transition">Contact</a>
+            </nav>
+            <a href="https://wa.me/919876543210?text=Hi,%20I%20want%20to%20order%20pizza%20from%20Meet-n-Eat%20Kapra" target="_blank" class="hidden sm:inline-flex items-center gap-2 bg-green-600 text-white px-5 py-2.5 rounded-full font-semibold shadow-lg hover:bg-green-700 transition">
+                <i class="fa-brands fa-whatsapp text-xl"></i> Order Now
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative bg-slate-900 text-white py-24 lg:py-32 overflow-hidden">
+        <div class="absolute inset-0 opacity-40 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&q=80&w=1920');"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-950 via-slate-950/80 to-transparent"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-start gap-6">
+            <span class="bg-red-600 text-white text-xs sm:text-sm font-bold uppercase tracking-widest px-3 py-1 rounded-full">Kapra's Favorite Pizzeria</span>
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-black tracking-tight max-w-3xl leading-none">
+                Hot, Cheese & Loaded Pizzas in <span class="text-red-500">Kapra</span>
+            </h1>
+            <p class="text-lg sm:text-xl text-slate-300 max-w-xl">
+                Experience the authentic taste of crispy crusts, melting mozzarella, and secret spice blends right in your neighborhood.
+            </p>
+            <div class="flex flex-wrap gap-4 mt-2">
+                <a href="#menu" class="bg-red-600 hover:bg-red-700 text-white font-bold px-8 py-4 rounded-xl shadow-xl transition text-lg">Explore Menu</a>
+                <a href="https://wa.me/919876543210?text=Hi,%20I%20want%20to%20order%20pizza%20from%20Meet-n-Eat%20Kapra" target="_blank" class="bg-green-600 hover:bg-green-700 text-white font-bold px-8 py-4 rounded-xl shadow-xl transition text-lg flex items-center gap-3">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i> WhatsApp Order
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Menu Items -->
+    <section id="menu" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mb-4">Our Popular Menu</h2>
+            <p class="text-slate-600">Handcrafted with love, baked to perfection. Choose your favorite slice of joy.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Item 1 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col justify-between">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&q=80&w=600" alt="Margherita Pizza" class="h-56 w-full object-cover">
+                <div class="p-6 flex flex-col flex-grow justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">Classic Margherita</h3>
+                            <span class="text-red-600 font-extrabold text-xl">₹249</span>
+                        </div>
+                        <p class="text-slate-600 text-sm mb-4">Loaded with extra mozzarella cheese, fresh basil leaves, and our signature tangy tomato sauce.</p>
+                    </div>
+                    <a href="https://wa.me/919876543210?text=Hi,%20I%20want%20to%20order%20Classic%20Margherita%20(₹249)" target="_blank" class="w-full text-center bg-slate-100 hover:bg-green-600 hover:text-white text-slate-800 font-bold py-3 rounded-xl transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order via WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col justify-between">
+                <img src="https://images.unsplash.com/photo-1595750058097-40899bb4a259?auto=format&fit=crop&q=80&w=600" alt="Farmhouse Supreme" class="h-56 w-full object-cover">
+                <div class="p-6 flex flex-col flex-grow justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">Farmhouse Supreme</h3>
+                            <span class="text-red-600 font-extrabold text-xl">₹399</span>
+                        </div>
+                        <p class="text-slate-600 text-sm mb-4">Crispy capsicum, crunchy onions, juicy tomatoes, sweet corn, and fresh mushrooms.</p>
+                    </div>
+                    <a href="https://wa.me/919876543210?text=Hi,%20I%20want%20to%20order%20Farmhouse%20Supreme%20(₹399)" target="_blank" class="w-full text-center bg-slate-100 hover:bg-green-600 hover:text-white text-slate-800 font-bold py-3 rounded-xl transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order via WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col justify-between">
+                <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&q=80&w=600" alt="Spicy Chicken Tikka" class="h-56 w-full object-cover">
+                <div class="p-6 flex flex-col flex-grow justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">Spicy Chicken Tikka</h3>
+                            <span class="text-red-600 font-extrabold text-xl">₹449</span>
+                        </div>
+                        <p class="text-slate-600 text-sm mb-4">Tandoori chicken tikka chunks, red paprika, onions, and spicy herbs for the ultimate desi kick.</p>
+                    </div>
+                    <a href="https://wa.me/919876543210?text=Hi,%20I%20want%20to%20order%20Spicy%20Chicken%20Tikka%20(₹449)" target="_blank" class="w-full text-center bg-slate-100 hover:bg-green-600 hover:text-white text-slate-800 font-bold py-3 rounded-xl transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order via WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col justify-between">
+                <img src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?auto=format&fit=crop&q=80&w=600" alt="Peri Peri Veg Pizza" class="h-56 w-full object-cover">
+                <div class="p-6 flex flex-col flex-grow justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">Peri Peri Veg</h3>
+                            <span class="text-red-600 font-extrabold text-xl">₹349</span>
+                        </div>
+                        <p class="text-slate-600 text-sm mb-4">Loaded with peri peri spiced paneer, capsicum, red paprika, and fiery liquid cheese.</p>
+                    </div>
+                    <a href="https://wa.me/919876543210?text=Hi,%20I%20want%20to%20order%20Peri%20Peri%20Veg%20(₹349)" target="_blank" class="w-full text-center bg-slate-100 hover:bg-green-600 hover:text-white text-slate-800 font-bold py-3 rounded-xl transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order via WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col justify-between">
+                <img src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&q=80&w=600" alt="Double Cheese Pepperoni" class="h-56 w-full object-cover">
+                <div class="p-6 flex flex-col flex-grow justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">Double Cheese Burst</h3>
+                            <span class="text-red-600 font-extrabold text-xl">₹499</span>
+                        </div>
+                        <p class="text-slate-600 text-sm mb-4">A molten layer of liquid cheese stuffed between two crusts, topped with herbs and extra cheese.</p>
+                    </div>
+                    <a href="https://wa.me/919876543210?text=Hi,%20I%20want%20to%20order%20Double%20Cheese%20Burst%20(₹499)" target="_blank" class="w-full text-center bg-slate-100 hover:bg-green-600 hover:text-white text-slate-800 font-bold py-3 rounded-xl transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order via WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="bg-white rounded-2xl shadow-md overflow-hidden hover:shadow-xl transition flex flex-col justify-between">
+                <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&q=80&w=600" alt="Choco Lava Cake" class="h-56 w-full object-cover">
+                <div class="p-6 flex flex-col flex-grow justify-between">
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-xl font-bold text-slate-900">Choco Lava Cake</h3>
+                            <span class="text-red-600 font-extrabold text-xl">₹129</span>
+                        </div>
+                        <p class="text-slate-600 text-sm mb-4">Warm, gooey chocolate cake with a delicious molten chocolate center that melts in your mouth.</p>
+                    </div>
+                    <a href="https://wa.me/919876543210?text=Hi,%20I%20want%20to%20order%20Choco%20Lava%20Cake%20(₹129)" target="_blank" class="w-full text-center bg-slate-100 hover:bg-green-600 hover:text-white text-slate-800 font-bold py-3 rounded-xl transition flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Order via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="bg-white py-20 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-red-600 font-bold uppercase tracking-wider text-sm">About Meet-n-Eat Pizza</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mt-2 mb-6">Serving Happiness Slice by Slice in Kapra</h2>
+                <p class="text-slate-600 mb-4 leading-relaxed">
+                    Welcome to Meet-n-Eat Pizza Kapra, where great food meets great company! We started with a simple vision: to serve mouth-watering, premium-quality pizzas without burning a hole in your pocket. 
+                </p>
+                <p class="text-slate-600 mb-6 leading-relaxed">
+                    Whether it's a family gathering, a quick evening snack with friends, or a solo craving, our cozy ambiance and fast delivery make us your go-to destination in Kapra.
+                </p>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                        <h4 class="font-black text-2xl text-red-600">100%</h4>
+                        <p class="text-sm text-slate-600">Fresh Mozzarella</p>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-100">
+                        <h4 class="font-black text-2xl text-red-600">30 Min</h4>
+                        <p class="text-sm text-slate-600">Quick Delivery in Kapra</p>
+                    </div>
+                </div>
+            </div>
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&q=80&w=800" alt="Restaurant Ambiance" class="rounded-2xl shadow-xl w-full object-cover h-[450px]">
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section id="reviews" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-16">
+            <h2 class="text-3xl sm:text-4xl font-black text-slate-900 mb-4">What Our Customers Say</h2>
+            <p class="text-slate-600">Don't just take our word for it—hear from pizza lovers around Kapra.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Review 1 -->
+            <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 flex flex-col justify-between">
+                <div>
+                    <div class="flex text-amber-400 gap-1 mb-4 text-sm">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 mb-6 italic">"The best pizza place in Kapra hands down! The cheese burst is out of this world and delivery is always piping hot."</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-10 h-10 bg-red-100 text-red-600 font-bold rounded-full flex items-center justify-center">R</div>
+                    <div>
+                        <h4 class="font-bold text-slate-900">Rahul Sharma</h4>
+                        <span class="text-xs text-slate-500">Local Guide</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 flex flex-col justify-between">
+                <div>
+                    <div class="flex text-amber-400 gap-1 mb-4 text-sm">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-slate-700 mb-6 italic">"Super convenient ordering via WhatsApp. Ordered Farmhouse Supreme for a family movie night and everyone loved it!"</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-10 h-10 bg-red-100 text-red-600 font-bold rounded-full flex items-center justify-center">P</div>
+                    <div>
+                        <h4 class="font-bold text-slate-900">Priya Reddy</h4>
+                        <span class="text-xs text-slate-500">Kapra Resident</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 3 -->
+            <div class="bg-white p-8 rounded-2xl shadow-md border border-slate-100 flex flex-col justify-between">
+                <div>
+                    <div class="flex text-amber-400 gap-1 mb-4 text-sm">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="text-slate-700 mb-6 italic">"Great ambiance for hanging out with friends. Their Chicken Tikka Pizza and Choco Lava cake combination is unbeatable."</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="w-10 h-10 bg-red-100 text-red-600 font-bold rounded-full flex items-center justify-center">A</div>
+                    <div>
+                        <h4 class="font-bold text-slate-900">Akhil Kumar</h4>
+                        <span class="text-xs text-slate-500">Regular Customer</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <footer id="contact" class="bg-slate-900 text-white pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+            <div>
+                <div class="flex items-center gap-2 mb-4">
+                    <i class="fa-solid fa-pizza-slice text-red-600 text-2xl"></i>
+                    <span class="text-xl font-black tracking-wider uppercase">Meet-n-Eat <span class="text-red-600">Pizza</span></span>
+                </div>
+                <p class="text-slate-400 text-sm leading-relaxed">
+                    Your neighborhood destination for cheesy crusts, great vibes, and unforgettable flavors in Kapra.
+                </p>
+            </div>
+            <div>
+                <h3 class="text-lg font-bold mb-4 border-b border-slate-800 pb-2">Contact Info</h3>
+                <p class="text-slate-400 text-sm mb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-red-500"></i> Main Road, Kapra, Secunderabad, Telangana
+                </p>
+                <p class="text-slate-400 text-sm mb-2 flex items-center gap-2">
+                    <i class="fa-solid fa-phone text-red-500"></i> +91 98765 43210
+                </p>
+                <p class="text-slate-400 text-sm flex items-center gap-2">
+                    <i class="fa-solid fa-clock text-red-500"></i> Open Daily: 11:00 AM - 11:00 PM
+                </p>
+            </div>
+            <div>
+                <h3 class="text-lg font-bold mb-4 border-b border-slate-800 pb-2">Quick Order</h3>
+                <p class="text-slate-400 text-sm mb-4">Skip the wait! Order directly through WhatsApp for lightning-fast home delivery.</p>
+                <a href="https://wa.me/919876543210?text=Hi,%20I%20want%20to%20order%20pizza%20from%20Meet-n-Eat%20Kapra" target="_blank" class="inline-flex items-center gap-2 bg-green-600 text-white px-6 py-3 rounded-xl font-bold hover:bg-green-700 transition">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-slate-800 pt-6 text-center text-xs text-slate-500">
+            &copy; <span id="current-year"></span> Meet-n-Eat Pizza Kapra. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Floating Green WhatsApp Button -->
+    <a href="https://wa.me/919876543210?text=Hi,%20I%20want%20to%20order%20pizza%20from%20Meet-n-Eat%20Kapra" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 hover:bg-green-600 text-white w-16 h-16 rounded-full shadow-2xl flex items-center justify-center text-3xl transition transform hover:scale-110 focus:outline-none" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Auto update copyright year
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
