@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizza Hub 2 - Delicious Wood-Fired Pizzas</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased selection:bg-red-500 selection:text-white">
+
+    <!-- Header / Navbar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2">
+                <span class="bg-red-600 text-white p-2 rounded-xl text-2xl font-black tracking-wider flex items-center justify-center w-10 h-10 shadow-md shadow-red-200">P</span>
+                <span class="text-xl sm:text-2xl font-extrabold tracking-tight text-gray-900">Pizza<span class="text-red-600">Hub 2</span></span>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 font-medium text-gray-600">
+                <a href="#home" class="hover:text-red-600 transition">Home</a>
+                <a href="#menu" class="hover:text-red-600 transition">Menu</a>
+                <a href="#about" class="hover:text-red-600 transition">About Us</a>
+                <a href="#reviews" class="hover:text-red-600 transition">Reviews</a>
+                <a href="#contact" class="hover:text-red-600 transition">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <a href="https://wa.me/919876543210?text=Hi%20Pizza%20Hub%202,%20I%20want%20to%20order%20a%20pizza!" target="_blank" class="hidden sm:inline-flex items-center gap-2 bg-red-600 hover:bg-red-700 text-white px-5 py-2.5 rounded-full font-medium shadow-lg shadow-red-600/30 transition transform hover:-translate-y-0.5">
+                    <i class="fa-solid fa-phone"></i> Call to Order
+                </a>
+                <!-- Mobile Menu Button -->
+                <button id="menu-btn" class="md:hidden text-gray-700 focus:outline-none text-2xl">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b px-4 pt-2 pb-6 space-y-3 shadow-lg">
+            <a href="#home" class="block text-gray-600 hover:text-red-600 font-medium py-1">Home</a>
+            <a href="#menu" class="block text-gray-600 hover:text-red-600 font-medium py-1">Menu</a>
+            <a href="#about" class="block text-gray-600 hover:text-red-600 font-medium py-1">About Us</a>
+            <a href="#reviews" class="block text-gray-600 hover:text-red-600 font-medium py-1">Reviews</a>
+            <a href="#contact" class="block text-gray-600 hover:text-red-600 font-medium py-1">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section id="home" class="relative bg-gradient-to-r from-gray-900 via-gray-900/90 to-red-950 text-white py-24 lg:py-32 overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#ef4444_1px,transparent_1px)] [background-size:16px_16px]"></div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6 text-center lg:text-left">
+                <span class="inline-flex items-center gap-2 bg-red-500/20 border border-red-500/30 text-red-400 px-4 py-1.5 rounded-full text-sm font-semibold tracking-wide">
+                    <i class="fa-solid fa-fire">#1 Pizza Destination in Town</i>
+                </span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                    Hot, Fresh & Cheesy <span class="text-red-500">Pizzas</span> Delivered Fast!
+                </h1>
+                <p class="text-lg text-gray-300 max-w-xl mx-auto lg:mx-0">
+                    Experience authentic Italian crusts loaded with rich sauces, premium mozzarella, and farm-fresh toppings at Pizza Hub 2.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                    <a href="#menu" class="w-full sm:w-auto bg-red-600 hover:bg-red-700 text-white text-center px-8 py-4 rounded-full font-bold shadow-xl shadow-red-600/30 transition transform hover:-translate-y-0.5">
+                        Explore Menu
+                    </a>
+                    <a href="https://wa.me/919876543210?text=Hi%20Pizza%20Hub%202,%20I%20want%20to%20order%20a%20pizza!" target="_blank" class="w-full sm:w-auto bg-emerald-600 hover:bg-emerald-700 text-white text-center px-8 py-4 rounded-full font-bold shadow-xl shadow-emerald-600/30 transition transform hover:-translate-y-0.5 flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-xl"></i> Order via WhatsApp
+                    </a>
+                </div>
+            </div>
+            <div class="flex justify-center">
+                <div class="relative w-72 h-72 sm:w-96 sm:h-96 lg:w-[450px] lg:h-[450px]">
+                    <div class="absolute inset-0 bg-red-600 rounded-full filter blur-3xl opacity-30 animate-pulse"></div>
+                    <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=80" alt="Delicious Pizza" class="relative rounded-full object-cover w-full h-full shadow-2xl border-4 border-white/10">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Menu Items -->
+    <section id="menu" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-red-600 font-bold uppercase tracking-wider text-sm mb-2">Crispy & Delicious</h2>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-gray-900">Our Popular Menu Items</h3>
+                <p class="text-gray-600 mt-2">Hand-tossed daily with love and the finest ingredients.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Menu Item 1 -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative overflow-hidden h-60">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80" alt="Margherita Supreme" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-red-600 text-xs font-bold px-3 py-1 rounded-full shadow">Bestseller</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-xl font-bold text-gray-900">Margherita Supreme</h4>
+                            <span class="text-lg font-extrabold text-red-600">₹349</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow">Classic loaded with extra mozzarella cheese, fresh basil, and signature tangy tomato sauce.</p>
+                        <a href="https://wa.me/919876543210?text=Hi%20Pizza%20Hub%202,%20I%20would%20like%20to%20order%20Margherita%20Supreme%20(₹349)." target="_blank" class="w-full bg-gray-900 hover:bg-red-600 text-white text-center py-3 rounded-xl font-semibold transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-emerald-400"></i> Order Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Menu Item 2 -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative overflow-hidden h-60">
+                        <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=600&q=80" alt="Double Pepperoni Feast" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-red-600 text-xs font-bold px-3 py-1 rounded-full shadow">Hot & Spicy</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-xl font-bold text-gray-900">Double Pepperoni Feast</h4>
+                            <span class="text-lg font-extrabold text-red-600">₹499</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow">Loaded generously with double layers of spicy pepperoni and oozing melted mozzarella.</p>
+                        <a href="https://wa.me/919876543210?text=Hi%20Pizza%20Hub%202,%20I%20would%20like%20to%20order%20Double%20Pepperoni%20Feast%20(₹499)." target="_blank" class="w-full bg-gray-900 hover:bg-red-600 text-white text-center py-3 rounded-xl font-semibold transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-emerald-400"></i> Order Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Menu Item 3 -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative overflow-hidden h-60">
+                        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=80" alt="Farmhouse Veggie Overload" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-emerald-600 text-xs font-bold px-3 py-1 rounded-full shadow">Vegetarian</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-xl font-bold text-gray-900">Farmhouse Veggie Overload</h4>
+                            <span class="text-lg font-extrabold text-red-600">₹399</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow">Crisp capsicum, juicy tomatoes, sweet corn, mushrooms, and fresh onions on a herbed crust.</p>
+                        <a href="https://wa.me/919876543210?text=Hi%20Pizza%20Hub%202,%20I%20would%20like%20to%20order%20Farmhouse%20Veggie%20Overload%20(₹399)." target="_blank" class="w-full bg-gray-900 hover:bg-red-600 text-white text-center py-3 rounded-xl font-semibold transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-emerald-400"></i> Order Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Menu Item 4 -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative overflow-hidden h-60">
+                        <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?auto=format&fit=crop&w=600&q=80" alt="BBQ Chicken Tikka" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-red-600 text-xs font-bold px-3 py-1 rounded-full shadow">Chef's Special</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-xl font-bold text-gray-900">BBQ Chicken Tikka</h4>
+                            <span class="text-lg font-extrabold text-red-600">₹459</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow">Smoky BBQ chicken tikka chunks, red onions, cilantro, and drizzled with tangy barbecue sauce.</p>
+                        <a href="https://wa.me/919876543210?text=Hi%20Pizza%20Hub%202,%20I%20would%20like%20to%20order%20BBQ%20Chicken%20Tikka%20(₹459)." target="_blank" class="w-full bg-gray-900 hover:bg-red-600 text-white text-center py-3 rounded-xl font-semibold transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-emerald-400"></i> Order Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Menu Item 5 -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative overflow-hidden h-60">
+                        <img src="https://images.unsplash.com/photo-1541745537411-b8046dc6d66c?auto=format&fit=crop&w=600&q=80" alt="Four Cheese Blast" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-red-600 text-xs font-bold px-3 py-1 rounded-full shadow">Cheesy</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-xl font-bold text-gray-900">Four Cheese Blast</h4>
+                            <span class="text-lg font-extrabold text-red-600">₹429</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow">A heavy blend of Mozzarella, Cheddar, Parmesan, and Gouda cheese for ultimate cheese lovers.</p>
+                        <a href="https://wa.me/919876543210?text=Hi%20Pizza%20Hub%202,%20I%20would%20like%20to%20order%20Four%20Cheese%20Blast%20(₹429)." target="_blank" class="w-full bg-gray-900 hover:bg-red-600 text-white text-center py-3 rounded-xl font-semibold transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-emerald-400"></i> Order Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Menu Item 6 -->
+                <div class="bg-gray-50 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition border border-gray-100 flex flex-col justify-between group">
+                    <div class="relative overflow-hidden h-60">
+                        <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=600&q=80" alt="Peri Peri Paneer" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                        <span class="absolute top-4 right-4 bg-white/90 backdrop-blur-sm text-red-600 text-xs font-bold px-3 py-1 rounded-full shadow">Spicy Treat</span>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <div class="flex justify-between items-start mb-2">
+                            <h4 class="text-xl font-bold text-gray-900">Peri Peri Paneer</h4>
+                            <span class="text-lg font-extrabold text-red-600">₹389</span>
+                        </div>
+                        <p class="text-gray-600 text-sm mb-6 flex-grow">Spicy peri peri marinated paneer cubes, capsicum, red paprika, and crisp onions.</p>
+                        <a href="https://wa.me/919876543210?text=Hi%20Pizza%20Hub%202,%20I%20would%20like%20to%20order%20Peri%20Peri%20Paneer%20(₹389)." target="_blank" class="w-full bg-gray-900 hover:bg-red-600 text-white text-center py-3 rounded-xl font-semibold transition flex items-center justify-center gap-2">
+                            <i class="fa-brands fa-whatsapp text-emerald-400"></i> Order Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-gray-50 border-t border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="grid grid-cols-2 gap-4">
+                <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=600&q=80" alt="Restaurant Interior" class="rounded-2xl shadow-md object-cover h-48 sm:h-64 w-full">
+                <img src="https://images.unsplash.com/photo-1590947132387-155cc02f3212?auto=format&fit=crop&w=600&q=80" alt="Making Pizza" class="rounded-2xl shadow-md object-cover h-48 sm:h-64 w-full mt-6">
+            </div>
+            <div class="space-y-6">
+                <h2 class="text-red-600 font-bold uppercase tracking-wider text-sm">About Pizza Hub 2</h2>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-gray-900 leading-tight">Crafting Perfection One Slice at a Time</h3>
+                <p class="text-gray-600">
+                    Welcome to Pizza Hub 2, where passion meets culinary art. We believe that great pizza starts with fresh dough made daily, authentic Italian tomatoes, and top-quality 100% real mozzarella cheese.
+                </p>
+                <p class="text-gray-600">
+                    Whether you're grabbing a quick bite with friends, hosting a family gathering, or enjoying a cozy movie night at home, our piping hot pizzas are guaranteed to satisfy your cravings.
+                </p>
+                <div class="grid grid-cols-3 gap-4 pt-4 border-t border-gray-200">
+                    <div>
+                        <h4 class="text-2xl font-black text-red-600">100%</h4>
+                        <p class="text-xs text-gray-500 font-medium">Real Mozzarella</p>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-black text-red-600">30 Min</h4>
+                        <p class="text-xs text-gray-500 font-medium">Fast Delivery</p>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-black text-red-600">4.8★</h4>
+                        <p class="text-xs text-gray-500 font-medium">Customer Rating</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section id="reviews" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-red-600 font-bold uppercase tracking-wider text-sm mb-2">Testimonials</h2>
+                <h3 class="text-3xl sm:text-4xl font-extrabold text-gray-900">What Our Customers Say</h3>
+                <p class="text-gray-600 mt-2">Read genuine reviews from our happy pizza lovers.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-yellow-400 gap-1 mb-4 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-700 italic mb-6">"The crust is unbelievably crispy on the outside and soft inside. The Double Pepperoni Feast is hands down the best in the city!"</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-red-100 text-red-600 font-bold rounded-full flex items-center justify-center">AR</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Aarav Sharma</h4>
+                            <p class="text-xs text-gray-500">Local Food Blogger</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-yellow-400 gap-1 mb-4 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-gray-700 italic mb-6">"Super fast delivery through WhatsApp ordering! The pizza arrived piping hot and the cheese pull was epic. Highly recommended!"</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-red-100 text-red-600 font-bold rounded-full flex items-center justify-center">PS</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Priya Singh</h4>
+                            <p class="text-xs text-gray-500">Regular Customer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-gray-50 p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-yellow-400 gap-1 mb-4 text-sm">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                        </div>
+                        <p class="text-gray-700 italic mb-6">"Ordered the Farmhouse Veggie and Four Cheese Blast for a house party. Everyone loved it. Great portions for the price!"</p>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 bg-red-100 text-red-600 font-bold rounded-full flex items-center justify-center">RK</div>
+                        <div>
+                            <h4 class="font-bold text-gray-900">Rahul Kapoor</h4>
+                            <p class="text-xs text-gray-500">Verified Buyer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="bg-gray-900 text-white pt-16 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+            <div class="space-y-4">
+                <a href="#" class="flex items-center gap-2">
+                    <span class="bg-red-600 text-white p-2 rounded-xl text-2xl font-black tracking-wider flex items-center justify-center w-10 h-10 shadow-md">P</span>
+                    <span class="text-xl font-extrabold tracking-tight text-white">Pizza<span class="text-red-500">Hub 2</span></span>
+                </a>
+                <p class="text-gray-400 text-sm">
+                    Serving happiness in every box. Authentic wood-fired flavor right to your doorstep.
+                </p>
+                <div class="flex gap-4 pt-2">
+                    <a href="#" class="w-9 h-9 bg-gray-800 hover:bg-red-600 rounded-full flex items-center justify-center transition text-white"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-9 h-9 bg-gray-800 hover:bg-red-600 rounded-full flex items-center justify-center transition text-white"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-9 h-9 bg-gray-800 hover:bg-red-600 rounded-full flex items-center justify-center transition text-white"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-4 border-b border-gray-800 pb-2">Quick Links</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#home" class="hover:text-red-500 transition">Home</a></li>
+                    <li><a href="#menu" class="hover:text-red-500 transition">Menu</a></li>
+                    <li><a href="#about" class="hover:text-red-500 transition">About Us</a></li>
+                    <li><a href="#reviews" class="hover:text-red-500 transition">Customer Reviews</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-4 border-b border-gray-800 pb-2">Opening Hours</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li>Monday - Thursday: 11:00 AM - 11:00 PM</li>
+                    <li>Friday - Saturday: 11:00 AM - Midnight</li>
+                    <li>Sunday: 12:00 PM - 11:00 PM</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-4 border-b border-gray-800 pb-2">Contact Info</h4>
+                <ul class="space-y-3 text-sm text-gray-400">
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-location-dot text-red-500 mt-1"></i>
+                        <span>123 Food Street, MG Road, Near Central Plaza, New Delhi</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-phone text-red-500"></i>
+                        <span>+91 98765 43210</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-envelope text-red-500"></i>
+                        <span>orders@pizzahub2.com</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-gray-800 text-center text-sm text-gray-500">
+            <p>&copy; 2026 Pizza Hub 2. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Green Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210?text=Hi%20Pizza%20Hub%202,%20I%20want%20to%20order%20a%20pizza!" target="_blank" class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition transform hover:scale-110 active:scale-95" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- JavaScript for Mobile Menu Toggle -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on clicking a link
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
