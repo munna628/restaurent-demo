@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malabar Stories - Sainikpuri</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-50 text-stone-800 font-sans">
+
+    <!-- Navbar -->
+    <nav class="bg-stone-900 text-stone-100 fixed w-full z-50 shadow-md">
+        <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+            <span class="text-xl font-bold tracking-wider text-amber-500">Malabar Stories</span>
+            <div class="space-x-6 text-sm font-medium hidden md:block">
+                <a href="#menu" class="hover:text-amber-400 transition">Menu</a>
+                <a href="#reviews" class="hover:text-amber-400 transition">Reviews</a>
+                <a href="#contact" class="hover:text-amber-400 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <header class="relative bg-stone-900 text-white pt-32 pb-24 md:pt-40 md:pb-32 px-4 text-center overflow-hidden">
+        <div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&q=80&w=1600')] bg-cover bg-center"></div>
+        <div class="relative max-w-3xl mx-auto">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4 tracking-tight">Authentic Malabar Flavours in Sainikpuri</h1>
+            <p class="text-lg md:text-xl text-stone-200 mb-8">Experience the rich heritage of Kerala spices, fresh seafood, and aromatic biryanis.</p>
+            <a href="#menu" class="bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transition duration-300">Explore Menu</a>
+        </div>
+    </header>
+
+    <!-- Popular Menu Items -->
+    <section id="menu" class="py-16 px-4 max-w-7xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-stone-900 mb-2">Popular Menu Items</h2>
+            <div class="w-16 h-1 bg-amber-600 mx-auto"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Item 1 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1633964913295-ceb43826e7c9?auto=format&fit=crop&q=80&w=600" alt="Biryani" class="w-auto h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-baseline mb-2">
+                        <h3 class="font-bold text-xl">Thalassery Chicken Biryani</h3>
+                        <span class="text-amber-600 font-bold text-lg">₹320</span>
+                    </div>
+                    <p class="text-stone-600 text-sm">Fragrant Kaima rice cooked with tender chicken, mild spices, and ghee, served with raita and pickle.</p>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1594041680534-e8c8cdebd659?auto=format&fit=crop&q=80&w=600" alt="Porotta and Beef" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-baseline mb-2">
+                        <h3 class="font-bold text-xl">Porotta & Beef Fry</h3>
+                        <span class="text-amber-600 font-bold text-lg">₹280</span>
+                    </div>
+                    <p class="text-stone-600 text-sm">Flaky, layered Kerala porottas served with spicy, slow-roasted traditional beef fry.</p>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1610057099443-fde8c4d50f91?auto=format&fit=crop&q=80&w=600" alt="Fish Pollichathu" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-baseline mb-2">
+                        <h3 class="font-bold text-xl">Karimeen Pollichathu</h3>
+                        <span class="text-amber-600 font-bold text-lg">₹450</span>
+                    </div>
+                    <p class="text-stone-600 text-sm">Pearl spot fish marinated in spicy masala, wrapped in a banana leaf, and pan-roasted.</p>
+                </div>
+            </div>
+
+            <!-- Item 4 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&q=80&w=600" alt="Prawns Roast" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-baseline mb-2">
+                        <h3 class="font-bold text-xl">Chemmeen Roast</h3>
+                        <span class="text-amber-600 font-bold text-lg">₹380</span>
+                    </div>
+                    <p class="text-stone-600 text-sm">Juicy prawns tossed in a thick onion, tomato, and freshly ground pepper paste.</p>
+                </div>
+            </div>
+
+            <!-- Item 5 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1516714435131-44d6b64dc6a2?auto=format&fit=crop&q=80&w=600" alt="Appam and Stew" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-baseline mb-2">
+                        <h3 class="font-bold text-xl">Appam with Veg Stew</h3>
+                        <span class="text-amber-600 font-bold text-lg">₹200</span>
+                    </div>
+                    <p class="text-stone-600 text-sm">Soft-centered, lacy hopper pancakes paired with a mild, creamy coconut milk vegetable stew.</p>
+                </div>
+            </div>
+
+            <!-- Item 6 -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden hover:shadow-xl transition">
+                <img src="https://images.unsplash.com/photo-1556761223-4c4282c73f77?auto=format&fit=crop&q=80&w=600" alt="Pathiri and Chicken Curry" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex justify-between items-baseline mb-2">
+                        <h3 class="font-bold text-xl">Nadan Kozhi Curry & Pathiri</h3>
+                        <span class="text-amber-600 font-bold text-lg">₹300</span>
+                    </div>
+                    <p class="text-stone-600 text-sm">Country-style spicy chicken curry served with soft rice flour flatbreads (Pathiri).</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section id="reviews" class="bg-stone-100 py-16 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-stone-900 mb-2">What Our Customers Say</h2>
+                <div class="w-16 h-1 bg-amber-600 mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-amber-500 mb-2">★★★★★</div>
+                    <p class="text-stone-600 italic mb-4">"The Thalassery Biryani transported me straight to Kozhikode! Incredible flavors and very authentic taste right here in Sainikpuri."</p>
+                    <h4 class="font-bold text-stone-900">- Rajesh Kumar</h4>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-amber-500 mb-2">★★★★★</div>
+                    <p class="text-stone-600 italic mb-4">"Amazing Porotta and Beef Fry. The service is warm and welcoming. If you love Kerala food, this is the best spot in town."</p>
+                    <h4 class="font-bold text-stone-900">- Sneha Reddy</h4>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-sm">
+                    <div class="text-amber-500 mb-2">★★★★★</div>
+                    <p class="text-stone-600 italic mb-4">"Karimeen Pollichathu was cooked to absolute perfection. Great ambiance and truly genuine Malabar spices."</p>
+                    <h4 class="font-bold text-stone-900">- Arun Menon</h4>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="bg-stone-900 text-stone-300 py-12 px-4 text-center">
+        <div class="max-w-xl mx-auto">
+            <h3 class="text-2xl font-bold text-amber-500 mb-4">Malabar Stories</h3>
+            <p class="mb-2">Sainikpuri, Secunderabad, Telangana</p>
+            <p class="mb-6">Open Daily: 12:00 PM - 11:00 PM</p>
+            <p class="text-sm text-stone-500">&copy; 2023 Malabar Stories Sainikpuri. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/919876543210?text=Hi,%20I%20would%20like%20to%20place%20an%20order%20at%20Malabar%20Stories%20Sainikpuri" target="_blank" class="fixed bottom-6 right-6 bg-emerald-500 hover:bg-emerald-600 text-white p-4 rounded-full shadow-2xl transition duration-300 z-50 flex items-center justify-center">
+        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="currentColor" viewBox="0 0 16 16">
+            <path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.348.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.342-.116-.007-.249-.007-.382-.007a.749.749 0 0 0-.535.252c-.187.198-.716.7-.716 1.707 0 1.006.734 1.976.837 2.113.103.138 1.44 2.196 3.487 3.078.487.21.867.335 1.163.43.488.156.933.134 1.284.081.393-.058 1.17-.478 1.334-.94.163-.463.163-.86.114-.94-.048-.081-.182-.132-.379-.232z"/>
+        </svg>
+    </a>
+
+</body>
+</html>
